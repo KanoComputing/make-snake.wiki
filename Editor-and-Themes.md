@@ -1,5 +1,6 @@
 # Editor
-The Editor is a tool to customise a theme. This theme can be found in your home directory: `~/Snake-content/custom_theme` [TODO: lying]
+The Editor is a tool to customise a theme.<br>
+This theme can be found in your home directory: `~/Snake-content/custom_theme` [TODO: lying]
 
 [TODO: screenshot of the editor]
 
@@ -28,6 +29,18 @@ A theme is composed by the colours and "pair of characters" for the different co
     },
 ```
 The default themes can be found in `/snake/themes.py`
+
+### Available curses colours
+```
+COLOR_BLACK
+COLOR_RED
+COLOR_GREEN
+COLOR_YELLOW
+COLOR_BLUE
+COLOR_MAGENTA
+COLOR_CYAN
+COLOR_WHITE
+```
 
 ### Classic
 
