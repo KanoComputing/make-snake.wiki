@@ -14,4 +14,16 @@ snake/<br>
 ...*stage.py* > Initialises the game based on the parameters passed as input.<br>
 ...*theme.py* > Load the appropriate theme.<br>
 ...*themes.py* > Defines the different themes.<br>
+
+snake-editor/<br>
+...*\_\_main\_\_.py* > Entry point. Initialises all the different components, needed to run the Editor on stand-alone.<br>
+...*console.py* > Contains a function to determine the console size. Duplicated code<br>
+...*controls.py* > Manages the user input.<br>
+...*game.py* > Positions the snake and apples.<br>
+...*gameloop.py* > Contains the infinite loop: update + rendering.<br>
+...*gamestate.py* > save/load the state (game statistics and level).<br>
+...*graphics.py* > All that has to do with the rendering.<br>
+...*menus.py* > Defines the different menus.<br>
+...*stage.py* > Sets the board size.<br>
+...*theme.py* > Load the custom theme.<br>
    
