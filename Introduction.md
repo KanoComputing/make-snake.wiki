@@ -39,7 +39,7 @@ Options:
 # Tutorial
 The aim of this project is to teach the use of a basic command with different arguments. The executable can be found under `/bin/make-snake`.<br>
 
-List of challenges:
+List of challenges:<br>
 1. `python snake` > launch the game 
 2. `python snake -b m` > change the board size through a parameter 
 3. `python snake -s f` > change the speed through a parameter
