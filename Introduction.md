@@ -6,8 +6,7 @@
 Make-Snake is installed by default in Kano OS.<br>
 Package name: make-snake<br>
 Executable path: /usr/bin/make-snake<br>
-
-Sources: /usr/share/make-snake
+Sources: /usr/share/make-snake<br>
 
 ### Other environments
 1. ```git clone git@github.com:KanoComputing/Snake.git```
