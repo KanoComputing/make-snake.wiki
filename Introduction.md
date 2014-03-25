@@ -3,11 +3,9 @@
 
 # How to install it 
 ### Kano OS
-Make-Snake is installed by default in Kano OS.
-
-Package name: make-snake
-
-Executable path: /usr/bin/make-snake
+Make-Snake is installed by default in Kano OS.<br>
+Package name: make-snake<br>
+Executable path: /usr/bin/make-snake<br>
 
 Sources: /usr/share/make-snake
 
@@ -39,7 +37,7 @@ Options:
 * Q > quit
 
 # Tutorial
-The aim of this project is to teach the use of a basic command with different arguments. The executable can be found under `/bin/make-snake`. 
+The aim of this project is to teach the use of a basic command with different arguments. The executable can be found under `/bin/make-snake`.<br>
 List of challenges:
 
 1. `python snake` > launch the game 
