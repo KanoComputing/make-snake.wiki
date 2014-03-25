@@ -34,6 +34,9 @@ Options:
   -m, --ModeTutorial    Closes game after game over
   -e, --editor          Enter editor mode
 ```
+# Controls
+* Keyboard arrows > Move
+* Q > quit
 
 # Tutorial
 The aim of this project is to teach the use of a basic command with different arguments. The executable can be found under `/bin/make-snake`. 
