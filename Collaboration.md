@@ -1,6 +1,7 @@
 ### How to collaborate
 * Fork the repo and send us a pull request!
 * Send us an email to `dev@kano.me` with your feedback, ideas or suggestions.
+* Visit the forum: http://talk.kano.me/
 
 ### ToDo: improvements and new features that can be added
 * **New themes**: you have a cool theme that you would like to be see featured in the game? Let us know!
