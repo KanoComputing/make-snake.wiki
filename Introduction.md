@@ -2,7 +2,7 @@
 [Snake](http://en.wikipedia.org/wiki/Snake_%28video_game%29) is a classic game invented on the late 1970s. 
 
 # How to install it 
-## Kano OS
+### Kano OS
 Make-Snake is installed by default in Kano OS.
 
 Package name: make-snake
@@ -11,7 +11,7 @@ Executable path: /usr/bin/make-snake
 
 Sources: /usr/share/make-snake
 
-## Other environments
+### Other environments
 1. ```git clone git@github.com:KanoComputing/Snake.git```
 1. ```cd Snake```
 1. ```python snake```
