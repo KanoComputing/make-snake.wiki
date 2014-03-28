@@ -1,5 +1,5 @@
 # The game
-[Snake](http://en.wikipedia.org/wiki/Snake_%28video_game%29) is a classic game invented in the late 1970s. The Make Snake project is a command line game that teaches beginners the basics of the linux shell while playing the classic game.
+Make Snake is a command line game that teaches beginners the basics of the linux shell while playing the [classic game](http://en.wikipedia.org/wiki/Snake_%28video_game%29).
 
 # How to install it 
 ### Kano OS
