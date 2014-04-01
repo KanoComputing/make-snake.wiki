@@ -2,7 +2,7 @@
 The Editor is a tool to customise a theme.<br>
 This theme can be found in your home directory: `~/Snake-content/custom_theme` [TODO: lying]
 
-[TODO: screenshot of the editor]
+![](http://i.imgur.com/8SxvN9V.png)
 
 # Themes
 
@@ -44,7 +44,7 @@ COLOR_WHITE
 
 ### Classic
 
-![Screenshot](http://s2.postimg.org/tzpt8rs09/snake.png)
+![Screenshot](http://i.imgur.com/RQrPGP0.png)
 
 ### Minimal
 
@@ -56,4 +56,4 @@ COLOR_WHITE
 
 ### 80s
 
-![80s theme screenshot](http://s23.postimg.org/k27e601uy/snake80s.jpg)
+![80s theme screenshot](http://i.imgur.com/m1L6ucv.png)
