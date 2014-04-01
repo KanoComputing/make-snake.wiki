@@ -16,7 +16,9 @@ https://www.virtualbox.org/wiki/Downloads
  - In Host-only Networks tab, click [+], accept default
 ![Host-only networks](http://i.imgur.com/7oUMiAX.png)
 
-[4.] Download Kano-Devbox image from:
+[4.] Download Kano-Devbox image:
+ - Link: 
+ - Extract the 2 files in the zip file into a folder of your choice
 
 [5.] Import Kano-Devbox image
  - In VirtualBox select File menu > Import Appliance
