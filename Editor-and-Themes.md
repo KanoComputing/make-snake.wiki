@@ -48,11 +48,11 @@ COLOR_WHITE
 
 ### Minimal
 
-![Minimal theme screenshot](http://s15.postimg.org/9qnoxbauj/snake_minimal.png)
+![Minimal theme screenshot](http://i.imgur.com/Vifr60Q.png)
 
 ### Jungle
 
-![Jungle theme screenshot](http://s9.postimg.org/f37kp89lr/snake_jungle.png)
+![Jungle theme screenshot](http://i.imgur.com/EowBXqS.png)
 
 ### 80s
 
