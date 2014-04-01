@@ -1,3 +1,11 @@
+### Dev environment
+1. Make sure you install [Kano DevBox](https://github.com/KanoComputing/make-snake/wiki/Kano-DevBox)
+2. Install make-snake using the icon on the desktop
+![Install snake](http://i.imgur.com/sxYYfuz.png)
+3. Now you will be able to run and develop make-snake on Kano DevBox!
+
+### Project details
+
 The project is written in Python2.7 with the [curses library](http://en.wikipedia.org/wiki/Curses_%28programming_library%29), expect for the tutorial (/bin/make-snake) with is a bash script. 
 
 snake/<br>
