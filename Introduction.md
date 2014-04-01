@@ -1,5 +1,5 @@
 # The game
-Make-Snake is a fun introduction to the Linux shell, with a command line game that lets you change sizes and themes. It’s a great teaching tool for beginners, easy to contribute to, and a fun game for anyone who wants to create their own version of the [classic game](http://en.wikipedia.org/wiki/Snake_%28video_game%29).
+Make-Snake is a fun introduction to the Linux shell, with a command line game that lets you change sizes and themes. It’s a great teaching tool for beginners, easy to contribute to, and a fun activity for anyone who wants to create their own version of the [classic game](http://en.wikipedia.org/wiki/Snake_%28video_game%29).
 
 # How to install it 
 ### Kano OS
