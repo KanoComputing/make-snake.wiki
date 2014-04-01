@@ -9,15 +9,7 @@ Executable path: /usr/bin/make-snake<br>
 Sources: /usr/share/make-snake<br>
 
 ### Other environments
-Make sure you meet the following dependencies:<br>
-```sudo apt-get install python-webkit```
-
-1. ```git clone git@github.com:KanoComputing/Snake.git```
-2. ```cd Snake```
-3. ```python snake```
-
-Dependencies: kanoapplib and kano-profile
-
+Follow the [development instructions](https://github.com/KanoComputing/make-snake/wiki/Development)
 
 # Options 
 ```
