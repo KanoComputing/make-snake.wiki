@@ -17,7 +17,7 @@ https://www.virtualbox.org/wiki/Downloads
 ![Host-only networks](http://i.imgur.com/7oUMiAX.png)
 
 [4.] Download Kano-Devbox image:
- - Link: 
+ - Link: http://dev.kano.me/public/Kano_Devbox_0.3.1.zip
  - Extract the 2 files in the zip file into a folder of your choice
 
 [5.] Import Kano-Devbox image
