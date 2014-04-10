@@ -1,5 +1,5 @@
 ### Dev environment: Kano DevBox
-1. Make sure you install [Kano DevBox](https://github.com/KanoComputing/make-snake/wiki/Kano-DevBox) and you start it
+1. Make sure you install [Kano DevBox](https://github.com/KanoComputing/kano-debber/wiki/Kano-DevBox) and you start it
 2. Install *make-snake* using the icon on the desktop
 ![Install snake](http://i.imgur.com/sxYYfuz.png)
 3. Now you will be able to run and develop make-snake on Kano DevBox! 
