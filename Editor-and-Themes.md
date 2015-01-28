@@ -1,6 +1,6 @@
 # Editor
 The Editor is a tool to customise a theme.<br>
-This theme can be found in your home directory: `~/Sanke-Content/`
+This theme can be found in your home directory: `~/Snake-Content/`
 
 ![](http://i.imgur.com/8SxvN9V.png)
 
